@@ -1,0 +1,6 @@
+.post-cover { height: 180px; object-fit: cover; }
+.post-cover-lg { max-height: 380px; object-fit: cover; }
+.placeholder-cover { background: linear-gradient(135deg, #1e1b4b, #6d28d9); }
+.post-body p { line-height: 1.75; }
+#results { transition: opacity .15s; }
+#results.loading { opacity: .5; }

@@ -1,0 +1,7 @@
+/vendor/
+/node_modules/
+.env
+/storage/*.sqlite
+/public/uploads/*
+!/public/uploads/.gitkeep
+.DS_Store
